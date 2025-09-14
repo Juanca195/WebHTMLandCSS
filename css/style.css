@@ -1,0 +1,545 @@
+* {
+    margin: 0;
+    box-sizing: border-box; /*propiedad que detaremina el ancho y alto de las cajas, border box siginifca que las medidad interior van a estar limitadas por la caja madrez*/
+}
+
+body {
+    background-image:url(../images/fondoBody2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-width: 100%;
+    margin-bottom: 60px;
+}
+
+html{
+    width: 100%;
+}
+
+/* Titulo y Menú */
+
+.cajaTituloMenu, .cajaPromocionPerfumes, .contenedorLeyendaForm{
+    width: 100%;
+}
+
+ul.navegacion{
+    display: flex;
+    flex-direction: column;
+}
+
+.cajaTituloMenu {
+    display: flex;
+    flex-direction: row;
+}
+
+.cajaCompraBtnMenu{
+    display: flex;
+    flex-direction: row;
+    background-image: url(../images/fondoMenu.jpg);
+    background-size: cover;
+    height: 90px;
+    width: 40%;
+    justify-content: space-evenly;
+    border-bottom: 4px solid rgb(104, 212, 255);
+    box-shadow: 10px 10px 10px -6px black;
+}
+
+.cajaCompraBtnMenu img{
+    width: 40px;
+    height: 40px;
+    margin: 20px;
+    align-items: center;
+    box-sizing: content-box;
+}
+
+.cajaCompraBtnMenu img:hover {
+    width: 50px;
+    height: 50px;
+    transition: 0.8s;
+    background-image: url(../images/FondoTitulo.jpg);
+    border-radius: 200px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.nombrePagina{
+    background-image: url(../images/FondoTitulo.jpg);
+    width: 60%;
+    height: 100px;
+    border-bottom-right-radius: 20px; 
+    border-bottom: 4px solid rgb(104, 212, 255); 
+    box-shadow: 0px 10px 10px -6px black; /*sobra de la caja*/
+}
+
+.nombrePagina h1{
+    font-family: 'Caveat', cursive;
+    font-size: 1.5cm;
+    height: 100px;
+    color: rgb(0, 0, 141);
+    text-shadow: 4px 2px 10px #ffffff;/*sombra del texto*/
+    text-align: center;
+}
+
+.menu {
+    display: none;
+}
+
+.menuDesplegable{
+    display: none;    
+}
+
+.menuDesplegable.show{
+    display: flex;
+    flex-direction: column;
+    background-color: #49c0f7;
+    justify-content: space-evenly;
+    width: 250px;
+    height: auto;
+    border-bottom: 4px solid rgb(104, 212, 255);
+    box-shadow: 0px 10px 10px -6px black;
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+    position: absolute;
+    right: 0px;
+    top: 90px;
+}
+
+.menuDesplegable.show li:hover{
+    background-image: url(../images/FondoTitulo.jpg);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 200px;
+    transition: 0.8s;
+    text-shadow: 4px 0px 2px rgb(255, 255, 255);
+    font-size: 1cm;
+}
+
+.menuDesplegable ul li{
+    margin: 20px;
+    list-style: none;
+    align-items: center;
+    font-family: 'Caveat', cursive;
+    font-size: 0.7cm;
+    opacity: 1;
+}
+
+.menuDesplegable ul li a{
+    text-decoration: none;
+}
+
+/* Imágenes */
+
+.cajaPromocionPerfumes{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    width: 100%;
+}
+
+.cajaPromocion{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    order: 2;
+}
+
+.cajaimagenes {
+    display: flex;    
+    flex-direction: column;
+    margin: 20px;
+    width: 100%;
+    order: 1;  
+}
+
+.imgSuperiores, .imgInferiores {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.promocion {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.imagenes img{
+    margin: 10px;
+    width: auto;
+    height: 150px;
+}
+  
+.imagenes{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+    border: 1px solid rgb(131, 216, 255);
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    width: 200px;
+}
+
+/* sección formularios */
+
+.contenedorLeyendaForm, .contenedorLeyendaFormSorteo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;    
+}
+
+.leyenda, .leyendaSorteo{    
+    color: rgb(0, 0, 141);
+    font-family: 'Caveat', cursive;
+    font-size: 1cm;
+    text-align: center;
+    padding: 20px;    
+    border-radius: 20px;
+    box-shadow: 0px 10px 10px black;
+    width: 400px;
+}
+
+.leyenda{
+    background-color: #91dcff;
+    border: 2px dashed rgb(27, 141, 247);
+}
+
+.leyendaSorteo{
+    background-color: #5499ff;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+}
+.formulario input, select, button{
+    margin: 10px;
+    border-radius: 3px;
+    height: 25px;
+}
+
+.formulario label{
+    font-family: 'Caveat', cursive;
+    font-size: 1cm;
+    color: rgb(0, 0, 141);
+    text-shadow: 10px 10px 20px white;
+}
+
+.cajaformulario, .cajaFormularioSorteo{    
+    border-radius: 10px;
+    box-shadow: 0px 10px 10px black;
+    width: 400px;
+    height: 380px;
+    margin: 20px;
+    padding: 20px;        
+}
+
+.cajaformulario{
+    background-image:url(../images/fondoForm3.jpg);
+}
+
+.cajaFormularioSorteo{
+    background-image:url(../images/fondoSorteo.jpg);
+}
+
+.captcha{
+    display: flex;
+    flex-direction: row;
+}
+
+.captcha p {
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(27, 141, 247);
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+.fondoCaptcha{
+    background-color: rgb(27, 141, 247);
+    border-radius: 5px;
+    font-weight: bold;/*el peso de la letra, negrita o italica, bold: negrita*/
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.fondoNoCaptcha{    
+    border-radius: 5px;
+    background-image: url(../images/fondoForm3.jpg);
+    font-weight: bold;
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.aclaracionSorteo{
+    color: rgb(0, 0, 141);
+    font-family: 'Caveat', cursive;
+    font-size: 0.5cm;
+    text-align: center;
+    padding: 10px;    
+    border-radius: 20px;
+    box-shadow: 0px 10px 10px black;
+    width: 400px;
+    background-color: #5499ff;
+    margin-bottom: 20px;
+}
+
+/*Buscardor (html2)*/
+
+.cajaBuscador{
+    margin: 20px;
+    font-family: 'Caveat', cursive;
+    font-size: 0.8cm;
+}
+
+.cajaBuscador h2{
+    background-color: #91dcff;
+    color: rgb(0, 0, 141);
+    font-family: 'Caveat', cursive;
+    font-size: 1cm;
+    padding: 10px;
+    border: 2px dashed rgb(27, 141, 247);
+    border-radius: 20px;
+    box-shadow: 0px 10px 10px black;
+    width: 200px;
+    text-align: center;
+}
+
+/* Tabla */
+
+thead:nth-of-type(1){/* indica el estilo que va tener el thead, y el parametro es la cantidad de elemento que va tener ese estilo*/
+    background-color: #3d5aff;
+}
+
+tbody tr:nth-child(even) {/*a las filas pares le da un color */
+    background-color: #99d6ff;
+}
+
+tbody tr:nth-child(odd) {/*a las filas impares le da un color*/
+    background-color: rgb(50, 172, 253);
+}
+
+.tabla {
+    margin-top: 20px;
+    border-radius: 40px;
+    padding-bottom: 100px;
+}
+
+tr, th, td{
+    padding: 10px;
+}
+
+/* acerca de (html 3)*/
+
+.infoPerfume{
+    margin: 20px;
+    font-family: 'Caveat', cursive;
+    font-size: 0.6cm;
+}
+.cajaInfoImagen{
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+}
+
+.cajaInfoImagen img{
+    width: 30em;
+    height: auto;
+}
+
+.parrafo{
+    text-align: justify;
+}
+
+.infoPag{
+    color: #3349c7;
+}
+
+/*Footer*/
+
+.cajaFooterRedes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer{
+    background: linear-gradient(to left, rgb(255, 255, 255), rgb(130, 255, 255), rgb(86, 201, 255));;
+    font-family: 'Caveat', cursive;
+    font-size: 0.6cm;
+    height: 50px;
+    text-align: center;
+    border-top: 4px solid rgb(104, 212, 255);
+    color: rgb(0, 0, 141);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    align-items: center;
+}
+
+.redSocial img{
+    height: 25px;
+    width: auto;
+    border: 0;
+    margin: 8px;
+    filter: brightness(80%);
+}
+
+@media only screen and (min-width: 660px){
+
+    /*Titulo y menú*/
+
+    .nombrePagina{
+        width: 40%;
+        height: 150px;
+    }
+    
+    .nombrePagina h1{
+        font-size: 7vw;
+        height: 140px;
+    }
+
+    .btnMenu{
+        display: none;
+    }
+
+    .menuDesplegable.show{
+        display: none;        
+    } 
+
+    .cajaCompraBtnMenu{
+        width: 10%;
+        filter: brightness(95%);/*Brillo de la caja*/
+    }
+    
+    .menu{
+        display: flex;
+        flex-direction: row;
+        background-image: url(../images/fondoMenu.jpg);
+        background-size: cover;
+        width: 50%;
+        height: 90px;
+        border-bottom: 4px solid rgb(104, 212, 255);
+        box-shadow: 0px 10px 10px -6px black;        
+    }
+    
+    .menu ul li:hover {
+        background-image: url(../images/FondoTitulo.jpg);
+        margin: 10px;
+        padding: 15px;
+        border-radius: 200px;
+        transition: 0.8s;
+        text-shadow: 4px 0px 2px rgb(255, 255, 255);
+        font-size: 1cm;       
+    }
+    
+    ul.navegacion {
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        padding-left: 0px;
+        width: 100%;        
+    }
+    
+    .menu ul li{
+        margin: 20px;
+        list-style: none;
+        align-items: center;
+        font-family: 'Caveat', cursive;
+        font-size: 0.7cm;
+    }
+    
+    .menu ul li a{
+        text-decoration: none;
+    }
+    
+    .menu ul li a:visited {
+        text-decoration: none;
+    }
+    
+    /* Imágenes */
+    
+    .cajaPromocionPerfumes{
+        flex-direction: row;
+    }
+    
+    .cajaPromocion{
+        width: 50%;
+        height: 100%;
+        order: 1;
+    }
+    
+    .cajaimagenes {
+        width: 50%;
+        height: 100%;
+        order: 2;
+    }
+    
+    .promocion {
+        width: 50vw;
+        margin: 40px;    
+    }
+    
+    .imagenes img{        
+        width: auto;
+        height: 150px;
+    }
+      
+    
+    /* sección formulario */
+    
+    .leyenda, .leyendaSorteo{
+        width: 700px;
+    }
+
+    .leyendaSorteo{
+        background-color: #5499ff;
+    }
+
+    /* Buscador (html 2) */
+
+    .cajaBuscador{
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 55% 45%;
+        grid-template-areas: 
+            "marcas estaciones"
+            "precios precios";
+    }
+    
+    /* Acerca de (html 3) */
+    
+    .infoPerfume{
+        width: 100%;
+        margin-right: 50px;
+    }
+
+    .infoPerfume p{
+        width: 90%;
+    }
+
+    .cajaInfoImagen{
+        flex-direction: row;
+        align-items: center;
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-areas: 
+            "infoPerfume imgAcercaDe";   
+    }
+
+    .cajaInfoImagen img{
+        width: 100%;
+    }
+
+    /* Footer */
+
+    .cajaFooterRedes{
+        justify-content: space-between;
+        padding-left: 10px;
+    }
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le parfum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="cajaTituloMenu">
+        <div class="nombrePagina">
+            <h1>Le parfum</h1>
+        </div>
+    
+        <nav class="menu menuDesplegable">
+            <ul class="navegacion">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="buscador.html">Buscador</a></li>
+                <li><a href="acercade.html">Acerca De</a></li>
+            </ul>            
+        </nav>
+        
+        <div class="cajaCompraBtnMenu">
+            <img src="images/carrito-de-compras.png" alt="">
+            <img src="images/btnMenu.png" alt="" class="btnMenu" id="botonMenu">           
+        </div>
+    </header>
+
+    <div class="cajaPromocionPerfumes">        
+        <div class="cajaPromocion">
+            <img src="images/perfumePromocion.jpg" alt="" class="promocion">
+        </div>
+        <div class="cajaimagenes">
+            <div class="imgSuperiores">
+                <div class="imagenes">
+                    <img src="images/Avon.jpg" alt="Exclusive in black">
+                    <h4>Exclusive in Black</h4>
+                    <p>$5500</p>
+                </div>
+    
+                <div class="imagenes">
+                    <img src="images/GIORGIOARMANI.jpg" alt="Acqua di Gio">
+                    <h4>Acqua Di Gio</h4>
+                    <p>$12000</p>
+                </div>
+            </div>
+
+            <div class="imgInferiores">
+                <div class="imagenes">
+                    <img src="images/Natura.jpg" alt="Kaiak Aventura">
+                    <h4>Kaiak Aventura</h4>
+                    <p>$8450</p>
+                </div>
+    
+                <div class="imagenes">
+                    <img src="images/Pacorabann.jpg" alt="Invictus">
+                    <h4>Invictus</h4>
+                    <p>$9300</p>
+                </div>
+            </div>
+       
+        </div>        
+    </div>
+
+    <div class="contenedorLeyendaForm">
+        <div class="leyenda">
+            <p>¡Registrate y recibí novedades todos los meses!</p>
+        </div>
+    
+        <div class="cajaformulario">
+            <form class="formulario" action="" id="formularioFuncion">
+                <label for="nombreForm1">Nombre: <input type="text" id="nombreForm1" autocomplete="off" maxlength="15" required></label>
+                <label for="emailForm1">Email: <input type="email" id="emailForm1" autocomplete="off" required></label>
+                <label for="interes">Interés: 
+                    <select name="" id="interes" required>
+                        <option value="">Elegir opción</option>
+                        <option value="">Fragancias</option>
+                        <option value="">Estilos</option>
+                        <option value="">Marcas</option>
+                        <option value="">Precios</option>
+                        <option value="">Descuentos</option>                         
+                    </select>                
+                </label>
+    
+                <div class="captcha">
+                    <p>Captcha: </p>
+                    <p id="numeroRandom"></p>
+                </div>
+                
+    
+                <input type="text" placeholder="Ingrese el número" id="respuesta" autocomplete="off" required>
+    
+                <div id="validoInvalido" class="fondoNoCaptcha">
+    
+                </div>                
+    
+                <button type="submit" class= "botones" id="validar">Validar Captcha / Enviar</button>
+            </form>
+        </div>
+    </div>
+    
+    <div class="contenedorLeyendaFormSorteo">
+        <div class="leyendaSorteo">
+            <p>¡Participá del sorteo y ganate grandes premios!</p>
+        </div>
+    
+        <div class="cajaFormularioSorteo">
+            <form class="formulario" action="" id="form">
+                <label for="nombreForm2">Nombre: <input id="nombreForm2" type="text" autocomplete="off" maxlength="15" required></label>
+                <label for="emailForm2">Email: <input id="emailForm2" type="email" autocomplete="off" required></label>
+                <label for="telefono">Teléfono: <input id="telefono" type="number" autocomplete="off" required></label>
+                <label for="premio">Premio: 
+                    <select name="" id="premio" required>
+                        <option value="">Elegir opción</option>
+                        <option value="Set perfumes Natura Hombre">Set perfumes Natura Hombre</option>
+                        <option value="Set perfumes Natura Mujer">Set perfumes Natura Mujer</option>
+                        <option value="Set perfumes Carolina Herrera">Set perfumes Carolina Herrera</option>
+                        <option value="Set perfumes Antonio Banderas">Set perfumes Antonio Banderas</option>
+                        <option value="Set perfumes Paco Rabanne">Set perfumes Paco Rabanne</option>                       
+                       
+                    </select>                
+                </label>
+    
+                
+                <button class="botones" id="botonAgregar">Agregar participante</button>
+
+                <button class="botones" id="botonAgregarTres">Agregar 3 *</button>
+
+            </form>
+        </div>
+
+        <div class="aclaracionSorteo">
+            <p>* Con el botón "Agregar 3" tendrás 3 veces más chances de ganar. Límite de uso: 2 veces.</p>
+        </div>
+        
+        <div id="errorCargaTabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Teléfono</th>
+                        <th>Premio</th>                
+                    </tr>
+                </thead>
+                <tbody id="tablaSorteo">
+                    
+                </tbody>
+
+            </table>
+        </div>
+
+        <button class="botones" id="vaciarTabla">Vaciar tabla</button>
+    </div>
+
+    <footer>
+        <div class="cajaFooterRedes">
+            <p>Le parfum - 2023</p>
+            <div class="redSocial">
+                <img src="images/instagram2.png" alt="instagram">
+                <img src="images/facebook2.png" alt="facebook">
+                <img src="images/twitter2.png" alt="twitter">
+                <img src="images/whatsapp2.png" alt="whatsapp">
+            </div>
+        </div>        
+    </footer>
+
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
